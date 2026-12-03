@@ -41,6 +41,7 @@ if ( XRAY_THEME_LIVE ) {
 		'contact-form',
 		'hide-gp-chrome',
 		'page-resources',
+		'page-legal',
 	);
 
 	foreach ( $xray_includes as $xray_include ) {

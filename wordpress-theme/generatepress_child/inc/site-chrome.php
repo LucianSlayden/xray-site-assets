@@ -83,6 +83,14 @@ function xray_site_footer() {
           <li><a href="mailto:info@xraygeoanalytics.com">Email Us</a></li>
         </ul>
       </div>
+
+      <div>
+        <h3>Legal</h3>
+        <ul class="xr-footer-list">
+          <li><a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/terms-of-service/' ) ); ?>">Terms of Service</a></li>
+        </ul>
+      </div>
     </div>
 
     <div class="xr-footer-bottom">
