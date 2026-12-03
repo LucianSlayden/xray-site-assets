@@ -18,12 +18,12 @@ function xray_legal_docs() {
 		'privacy-policy'   => array(
 			'file'      => 'privacy-policy.html',
 			'label'     => 'Privacy Policy',
-			'effective' => 'December 3, 2026',
+			'effective' => 'October 25, 2026',
 		),
 		'terms-of-service' => array(
 			'file'      => 'terms-of-service.html',
 			'label'     => 'Terms of Service',
-			'effective' => 'December 3, 2026',
+			'effective' => 'October 25, 2026',
 		),
 	);
 }
