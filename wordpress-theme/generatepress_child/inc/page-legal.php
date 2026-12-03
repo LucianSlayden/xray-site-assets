@@ -46,6 +46,14 @@ add_action( 'wp', function () {
 	remove_action( 'generate_footer', 'generate_construct_footer' );
 } );
 
+// No sidebar and no GeneratePress page title; the page prints its own heading.
+add_filter( 'generate_sidebar_layout', function ( $layout ) {
+	return xray_current_legal_doc() ? 'no-sidebar' : $layout;
+} );
+add_filter( 'generate_show_title', function ( $show ) {
+	return xray_current_legal_doc() ? false : $show;
+} );
+
 add_filter( 'body_class', function ( $classes ) {
 	if ( xray_current_legal_doc() ) {
 		$classes[] = 'xr-legal-page';

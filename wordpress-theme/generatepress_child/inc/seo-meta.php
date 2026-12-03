@@ -28,6 +28,14 @@ function xray_page_meta() {
 			'Learn More About X-Ray',
 			'We\'re early, and we want to hear from you. Whether you explore for minerals, invest in the space or want to work with us, send us a note and a co-founder will reply directly.',
 		),
+		'privacy-policy'   => array(
+			'Privacy Policy · X-Ray Geoanalytics',
+			'How X-Ray Geoanalytics collects, uses, discloses and protects personal data, and the rights and choices you have.',
+		),
+		'terms-of-service' => array(
+			'Terms of Service · X-Ray Geoanalytics',
+			'The terms that govern your use of the X-Ray Geoanalytics website, geospatial AI tools and other services.',
+		),
 	);
 	if ( is_front_page() ) {
 		$key = 'home';
@@ -39,6 +47,10 @@ function xray_page_meta() {
 		$key = 'about-us';
 	} elseif ( is_page( array( 'learn-more', 'request-demo' ) ) ) {
 		$key = 'learn-more';
+	} elseif ( is_page( 'privacy-policy' ) ) {
+		$key = 'privacy-policy';
+	} elseif ( is_page( 'terms-of-service' ) ) {
+		$key = 'terms-of-service';
 	} else {
 		return null;
 	}
